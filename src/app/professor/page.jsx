@@ -1,4 +1,4 @@
-import { verificarAcesso } from "@/libs/auth";
+import { verificarAcesso } from "@/lib/auth";
 
 export default async function Professor() {
     await verificarAcesso(['professor']);
